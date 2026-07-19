@@ -1,0 +1,50 @@
+/* Erf SEO editor box. Minimal, matches the WP admin look. */
+
+.erf-seo-box { font-size: 13px; }
+.erf-seo-field { margin: 0 0 16px; }
+.erf-seo-field > label { display: block; margin-bottom: 4px; }
+.erf-seo-hint { display: block; margin-top: 4px; color: #646970; font-size: 12px; }
+.erf-seo-count { float: right; color: #646970; }
+.erf-seo-count.over { color: #d63638; }
+
+/* snippet preview */
+.erf-seo-preview {
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 12px 14px;
+	margin: 0 0 18px;
+	background: #fff;
+	max-width: 640px;
+}
+.erf-seo-preview-url { color: #202124; font-size: 12px; margin-bottom: 2px; }
+.erf-seo-preview-title { color: #1a0dab; font-size: 18px; line-height: 1.3; }
+.erf-seo-preview-desc { color: #4d5156; font-size: 13px; line-height: 1.5; margin-top: 3px; }
+.erf-seo-preview .is-empty { color: #a7aaad; font-style: italic; }
+
+/* media picker */
+.erf-seo-media { display: flex; align-items: flex-start; gap: 12px; }
+.erf-seo-media-preview {
+	width: 120px; height: 68px;
+	border: 1px dashed #c3c4c7; border-radius: 4px;
+	background: #f6f7f7; flex: 0 0 auto;
+	display: flex; align-items: center; justify-content: center;
+	overflow: hidden;
+}
+.erf-seo-media-preview.has-image { border-style: solid; }
+.erf-seo-media-preview img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.erf-seo-media-buttons { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.erf-seo-media-clear { color: #d63638; }
+
+/* toggles */
+.erf-seo-toggles label { display: block; margin: 0 0 6px; }
+
+/* Pre-publish checklist */
+.erf-seo-checklist { margin-top: 14px; padding-top: 12px; border-top: 1px solid #e2e4e7; }
+.erf-seo-checklist > strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #646970; margin-bottom: 8px; }
+.erf-seo-checklist ul { margin: 0; }
+.erf-seo-chk { display: flex; gap: 8px; align-items: baseline; font-size: 12.5px; padding: 3px 0; color: #3c434a; }
+.erf-seo-chk-i { flex: none; width: 16px; text-align: center; font-weight: 700; font-family: ui-monospace, monospace; }
+.erf-seo-chk-ok .erf-seo-chk-i { color: #1a7a3c; }
+.erf-seo-chk-warn .erf-seo-chk-i { color: #b32d2e; }
+.erf-seo-chk-warn { color: #b32d2e; }
+.erf-seo-chk-info .erf-seo-chk-i { color: #8a8a8a; }
